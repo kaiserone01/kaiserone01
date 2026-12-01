@@ -18,6 +18,7 @@ TypeScript · Next.js · React · Node.js · Prisma · PostgreSQL · Capacitor (
 
 ## Contacto
 
+- Correo: mrporteles@gmail.com
 - LinkedIn: [luis-porteles](https://www.linkedin.com/in/luis-porteles-56474b133)
 - X: [@luisjporteles](https://x.com/luisjporteles)
 - Instagram: [@luis_justme01](https://instagram.com/luis_justme01)
