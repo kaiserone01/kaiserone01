@@ -13,9 +13,8 @@ TypeScript · Next.js · React · Node.js · Prisma · PostgreSQL · Capacitor (
 
 ## Proyectos públicos
 
-- [`newferapp`](https://github.com/kaiserone01/newferapp) — demo de rentabilidad (TypeScript)
-- [`Sifeditorfront`](https://github.com/kaiserone01/Sifeditorfront) / [`Sifeditorbackend`](https://github.com/kaiserone01/Sifeditorbackend) — editor SIFE (React + backend JavaScript)
-- [`React-Ecommerce`](https://github.com/kaiserone01/React-Ecommerce) — tienda en React
+- [`newferapp`](https://github.com/kaiserone01/newferapp) — calculadora de rentabilidad inmobiliaria (Next.js + TypeScript)
+- [`React-Ecommerce`](https://github.com/kaiserone01/React-Ecommerce) — tienda en línea de ejemplo (React)
 
 ## Contacto
 
