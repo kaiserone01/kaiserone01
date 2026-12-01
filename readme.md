@@ -1,17 +1,24 @@
-<h1 align="center">Hola 👋, Soy Luis Porteles</h1>
-<h3 align="center">Full stack developer</h3>
+<h1 align="center">Hola, soy Luis Porteles</h1>
+<p align="center">Full-stack developer · TypeScript, Next.js, Node.js, Prisma</p>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=kaiserone01&label=Profile%20views&color=0e75b6&style=flat" alt="kaiserone01" /> </p>
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://twitter.com/luisjporteles" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="luisjporteles" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/linkedin.com/in/luis-porteles-56474b133" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/luis-porteles-56474b133" height="30" width="40" /></a>
-<a href="https://fb.com/luis porteles" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="luis porteles" height="30" width="40" /></a>
-<a href="https://instagram.com/luis_justme01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="luis_justme01" height="30" width="40" /></a>
-<a href="https://discord.gg/luisjose#4619" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="luisjose#4619" height="30" width="40" /></a>
-</p>
+Construyo sistemas completos que se usan en producción: del modelo de datos al despliegue.
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## Ahora mismo
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaiserone01&show_icons=true&locale=en&layout=compact" alt="kaiserone01" /></p>
+**Adhara Fit** *(repo privado)* — sistema de gestión para un gimnasio en Perú: panel administrativo (Next.js + Prisma + PostgreSQL), check-in y vitrina de TV empaquetadas como APK de Android TV (Capacitor) con autoactualización OTA, CI/CD con GitHub Actions.
+
+## Stack
+
+TypeScript · Next.js · React · Node.js · Prisma · PostgreSQL · Capacitor (Android TV) · Docker · GitHub Actions
+
+## Proyectos públicos
+
+- [`newferapp`](https://github.com/kaiserone01/newferapp) — demo de rentabilidad (TypeScript)
+- [`Sifeditorfront`](https://github.com/kaiserone01/Sifeditorfront) / [`Sifeditorbackend`](https://github.com/kaiserone01/Sifeditorbackend) — editor SIFE (React + backend JavaScript)
+- [`React-Ecommerce`](https://github.com/kaiserone01/React-Ecommerce) — tienda en React
+
+## Contacto
+
+- LinkedIn: [luis-porteles](https://www.linkedin.com/in/luis-porteles-56474b133)
+- X: [@luisjporteles](https://x.com/luisjporteles)
+- Instagram: [@luis_justme01](https://instagram.com/luis_justme01)
